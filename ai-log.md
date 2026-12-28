@@ -1,0 +1,7 @@
+# AI log
+
+- **What was asked:** an AI assistant drafted the continuous-testing workflow, the k6 smoke script, the ZAP baseline config with its rule decisions, and the first version of the two triage notes, from the requirements and the reference listings in the course material.
+- **What was checked by running:** every gate, locally, before anything was pushed. The API project (6 passed) and the UI project (2 passed) were run with Playwright; the k6 script was run against the app on this machine (120/120 checks, p(95)=5.02 ms, all thresholds held); `npm audit --audit-level=high` returned 0 vulnerabilities. The planted threshold `p(95)<1` was chosen because those local numbers show it can never hold, so the failure is deterministic rather than a slow day.
+- **What was rejected:** a threshold of `p(95)<500` kept as a suggestion "to be tuned later" (the requirement fixes the number), `continue-on-error` on any gate, `if: success()` on the quality gate (a skipped required check does not block a merge), and caching node_modules instead of using `npm ci`.
+- **What was not done by AI:** the branch protection rule, the repository secrets, the Pages setting and the run screenshots are repository settings, made in the GitHub interface; the reviewer note and the disclosure sentence are written by me.
+- **Secrets:** no password, token or customer data was put into a prompt. `DEMO_TOKEN` is a local dummy value in a git-ignored `.env`; on the runner it comes from a repository secret.
