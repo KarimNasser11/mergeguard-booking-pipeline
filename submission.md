@@ -4,12 +4,12 @@ A GitHub Actions pipeline that blocks every pull request to `main` unless five q
 
 ## Links
 
-- Repository (public): <REPOSITORY URL>
+- Repository (public): https://github.com/KarimNasser11/mergeguard-booking-pipeline
 - Workflow: `.github/workflows/continuous-testing.yml`
-- Published Playwright report (GitHub Pages, from `main`): <PAGES URL>
-- Planted-failure pull request, red: <PLANTED-FAILURE PR URL>
-- Green rerun on the same pull request: <GREEN RERUN URL>
-- Green run on main: <GREEN RUN ON MAIN URL>
+- Published Playwright report (GitHub Pages, from `main`): https://karimnasser11.github.io/mergeguard-booking-pipeline/
+- Planted-failure pull request, red: https://github.com/KarimNasser11/mergeguard-booking-pipeline/pull/1
+- Green rerun on the same pull request: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589198747
+- Green run on main: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589860983
 
 ## What the pipeline does
 

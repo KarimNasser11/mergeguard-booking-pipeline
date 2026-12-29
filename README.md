@@ -95,7 +95,7 @@ The required check name `quality-gate` is the `name:` of the quality-gate job in
 
 The Playwright report of the UI smoke tests, published to GitHub Pages by the publish-report job on every push to main after all five test jobs pass:
 
-<PAGES URL>
+https://karimnasser11.github.io/mergeguard-booking-pipeline/
 
 - Published: only the playwright-report-ui artifact of the same run, built from test data.
 - Never published: the ZAP reports, the npm audit output, the k6 output or any file with a password, token or other credential. They stay run artifacts with 14-day retention.
@@ -166,10 +166,10 @@ Read the exit code with the table in ZAP exit-code decision. zap-report.html and
 
 Every link is a run of this repository. The five-question diagnosis of the planted failure is in docs/pipeline-evidence.md.
 
-- Planted-failure pull request (k6 threshold, merge blocked): <PLANTED-FAILURE PR URL>
-- Green rerun on that pull request after the fix: <GREEN RERUN URL>
-- Green run on main after the merge: <GREEN RUN ON MAIN URL>
-- Published Playwright report: <PAGES URL>
+- Planted-failure pull request (k6 threshold, merge blocked): https://github.com/KarimNasser11/mergeguard-booking-pipeline/pull/1
+- Green rerun on that pull request after the fix: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589198747
+- Green run on main after the merge: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589860983
+- Published Playwright report: https://karimnasser11.github.io/mergeguard-booking-pipeline/
 
 ![Merge button blocked by quality-gate on the planted-failure pull request](docs/images/merge-blocked.png)
 
@@ -195,7 +195,7 @@ Every gate was run locally before the pipeline was pushed (`docs/local-verificat
 
 Pipeline evidence:
 
-- First green run on main: <GREEN RUN ON MAIN URL>
-- Planted-failure pull request, red: <PLANTED-FAILURE PR URL>
-- Green rerun after restoring the threshold: <GREEN RERUN URL>
+- First green run on main: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589860983
+- Planted-failure pull request, red: https://github.com/KarimNasser11/mergeguard-booking-pipeline/pull/1
+- Green rerun after restoring the threshold: https://github.com/KarimNasser11/mergeguard-booking-pipeline/actions/runs/52589198747
 - The merge button on that pull request stayed blocked by `quality-gate` while the run was red (`docs/images/merge-blocked.png`).
